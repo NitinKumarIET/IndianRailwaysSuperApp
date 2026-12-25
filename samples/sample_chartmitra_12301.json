@@ -1,0 +1,26 @@
+{
+  "trainNumber": "12301",
+  "trainName": "Howrah - New Delhi Rajdhani Express",
+  "chartStatus": "FULLY_CHARTED",
+  "totalCapacity": 980,
+  "stations": [
+    {"code": "HWH", "name": "Howrah Jn", "arrTime": "--:--", "depTime": "16:50"},
+    {"code": "ASN", "name": "Asansol Jn", "arrTime": "18:57", "depTime": "19:00"},
+    {"code": "DHN", "name": "Dhanbad Jn", "arrTime": "19:55", "depTime": "20:00"},
+    {"code": "PNBE", "name": "Patna Jn", "arrTime": "22:10", "depTime": "22:20"},
+    {"code": "DDU", "name": "Pt DD Upadhyaya Jn", "arrTime": "00:45", "depTime": "00:55"},
+    {"code": "PRYJ", "name": "Prayagraj Jn", "arrTime": "02:43", "depTime": "02:45"},
+    {"code": "CNB", "name": "Kanpur Central", "arrTime": "04:40", "depTime": "04:45"},
+    {"code": "NDLS", "name": "New Delhi", "arrTime": "10:05", "depTime": "--:--"}
+  ],
+  "timeline": [
+    {"stationCode": "HWH", "boarding": 680, "deboarding": 0, "onboard": 680, "vacant": 300, "capacity": 980, "classWise": {"1A": 22, "2A": 100, "3A": 558}},
+    {"stationCode": "ASN", "boarding": 65, "deboarding": 25, "onboard": 720, "vacant": 260, "capacity": 980, "classWise": {"2A": 10, "3A": 55}},
+    {"stationCode": "DHN", "boarding": 45, "deboarding": 30, "onboard": 735, "vacant": 245, "capacity": 980, "classWise": {"2A": 5, "3A": 40}},
+    {"stationCode": "PNBE", "boarding": 75, "deboarding": 50, "onboard": 760, "vacant": 220, "capacity": 980, "classWise": {"2A": 15, "3A": 60}},
+    {"stationCode": "DDU", "boarding": 50, "deboarding": 60, "onboard": 750, "vacant": 230, "capacity": 980, "classWise": {"2A": 8, "3A": 42}},
+    {"stationCode": "PRYJ", "boarding": 40, "deboarding": 85, "onboard": 705, "vacant": 275, "capacity": 980, "classWise": {"2A": 6, "3A": 34}},
+    {"stationCode": "CNB", "boarding": 35, "deboarding": 140, "onboard": 600, "vacant": 380, "capacity": 980, "classWise": {"2A": 5, "3A": 30}},
+    {"stationCode": "NDLS", "boarding": 0, "deboarding": 600, "onboard": 0, "vacant": 980, "capacity": 980, "classWise": {}}
+  ]
+}

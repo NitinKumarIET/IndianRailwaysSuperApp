@@ -1,0 +1,849 @@
+{
+  "trainNumber": "12419",
+  "trainName": "Gomti Express",
+  "source": "LKO",
+  "destination": "NDLS",
+  "vbd": [
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 9,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 10,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 11,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 12,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 13,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 14,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 15,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 16,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 17,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 18,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 19,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 20,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 21,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 2,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 3,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 4,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 5,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 6,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 7,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 8,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 29,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 50,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 51,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 32,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 53,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 54,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 55,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 56,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 57,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 38,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 39,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 40,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 41,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 22,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 23,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 24,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 25,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 26,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 27,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 28,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 49,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 11,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 71,
+      "from": "FZD",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 52,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 48,
+      "from": "PHD",
+      "to": "ETW",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 7,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 75,
+      "from": "TDL",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 76,
+      "from": "SKB",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 77,
+      "from": "FZD",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 58,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 59,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 60,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 61,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 62,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 63,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 64,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 65,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 75,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 47,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 48,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 69,
+      "from": "TDL",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 72,
+      "from": "HRS",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 24,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 78,
+      "from": "ETW",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 42,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 20,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 19,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 18,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 17,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 16,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 67,
+      "from": "TDL",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C1",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 68,
+      "from": "TDL",
+      "to": "ALJN",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 9,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 64,
+      "from": "LKO",
+      "to": "ON",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 3,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 62,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 40,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 59,
+      "from": "PHD",
+      "to": "ETW",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 38,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 77,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 76,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 49,
+      "from": "RURA",
+      "to": "ETW",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 63,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    },
+    {
+      "coachName": "C2",
+      "cabinCoupe": null,
+      "cabinCoupeNo": null,
+      "berthCode": " ",
+      "berthNumber": 78,
+      "from": "LKO",
+      "to": "CNB",
+      "splitNo": 1
+    }
+  ],
+  "error": null
+}

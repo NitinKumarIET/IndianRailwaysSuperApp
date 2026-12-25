@@ -1,0 +1,13 @@
+TrainNumber,TrainName,StationCode,ScheduledTime,BoardingCount,DeboardingCount,PlatformNumber
+22436,Vande Bharat Express,NDLS,06:00,550,0,1
+12301,Howrah Rajdhani Express,HWH,16:50,920,0,9
+12951,Mumbai Tejas Rajdhani,MMCT,17:00,880,0,3
+12004,Lucknow Shatabdi Express,NDLS,06:10,640,0,2
+12127,Mumbai Pune Intercity,CSMT,06:40,780,0,8
+12626,Kerala Express,NDLS,20:10,910,0,3
+12565,Bihar Sampark Kranti,NDLS,06:30,1150,0,14
+12393,Sampoorna Kranti Express,PNBE,19:25,1200,0,1
+12553,Vaishali Express,GKP,16:45,950,0,2
+20607,Mysuru Vande Bharat,MAS,05:50,520,0,2A
+EMU-901,Suburban Fast Local,BVI,08:15,1450,850,3
+EMU-402,Suburban Slow Local,CSMT,08:45,1850,1400,1

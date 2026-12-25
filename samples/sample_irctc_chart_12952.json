@@ -1,0 +1,61 @@
+{
+  "trainNo": "12952",
+  "trainName": "New Delhi Tejas Rajdhani Express",
+  "jDate": "2026-10-05",
+  "sourceStation": "MMCT",
+  "destinationStation": "NDLS",
+  "chartStatus": "CHART_PREPARED",
+  "totalCapacity": 1086,
+  "stations": [
+    {"stationCode": "MMCT", "stationName": "Mumbai Central", "arrTime": "--:--", "depTime": "17:00", "distance": 0, "day": 1},
+    {"stationCode": "BVI", "stationName": "Borivali", "arrTime": "17:33", "depTime": "17:35", "distance": 30, "day": 1},
+    {"stationCode": "ST", "stationName": "Surat", "arrTime": "19:42", "depTime": "19:47", "distance": 263, "day": 1},
+    {"stationCode": "BRC", "stationName": "Vadodara Jn", "arrTime": "21:14", "depTime": "21:24", "distance": 392, "day": 1},
+    {"stationCode": "RTM", "stationName": "Ratlam Jn", "arrTime": "00:55", "depTime": "01:00", "distance": 653, "day": 2},
+    {"stationCode": "KOTA", "stationName": "Kota Jn", "arrTime": "03:45", "depTime": "03:55", "distance": 920, "day": 2},
+    {"stationCode": "NDLS", "stationName": "New Delhi", "arrTime": "08:35", "depTime": "--:--", "distance": 1386, "day": 2}
+  ],
+  "cList": [
+    {
+      "coachId": "H1",
+      "coachType": "1A",
+      "totalBerths": 24,
+      "allocations": [
+        {"berthNumber": 1, "berthType": "CAB", "booked": true, "from": "MMCT", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 2, "berthType": "CAB", "booked": true, "from": "MMCT", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 3, "berthType": "CP", "booked": true, "from": "BVI", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 4, "berthType": "CP", "booked": true, "from": "ST", "to": "KOTA", "quota": "GN"},
+        {"berthNumber": 5, "berthType": "CAB", "booked": true, "from": "KOTA", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 6, "berthType": "CAB", "booked": false, "from": "MMCT", "to": "NDLS", "quota": "VACANT"}
+      ]
+    },
+    {
+      "coachId": "A1",
+      "coachType": "2A",
+      "totalBerths": 52,
+      "allocations": [
+        {"berthNumber": 1, "berthType": "LB", "booked": true, "from": "MMCT", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 2, "berthType": "UB", "booked": true, "from": "MMCT", "to": "BRC", "quota": "GN"},
+        {"berthNumber": 3, "berthType": "LB", "booked": true, "from": "BVI", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 4, "berthType": "UB", "booked": true, "from": "BRC", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 5, "berthType": "SL", "booked": true, "from": "MMCT", "to": "RTM", "quota": "GN"},
+        {"berthNumber": 6, "berthType": "SU", "booked": true, "from": "RTM", "to": "NDLS", "quota": "GN"}
+      ]
+    },
+    {
+      "coachId": "B1",
+      "coachType": "3A",
+      "totalBerths": 72,
+      "allocations": [
+        {"berthNumber": 1, "berthType": "LB", "booked": true, "from": "MMCT", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 2, "berthType": "MB", "booked": true, "from": "MMCT", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 3, "berthType": "UB", "booked": true, "from": "MMCT", "to": "ST", "quota": "GN"},
+        {"berthNumber": 4, "berthType": "LB", "booked": true, "from": "BVI", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 5, "berthType": "MB", "booked": true, "from": "ST", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 6, "berthType": "UB", "booked": true, "from": "BRC", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 7, "berthType": "SL", "booked": true, "from": "RTM", "to": "NDLS", "quota": "GN"},
+        {"berthNumber": 8, "berthType": "SU", "booked": false, "from": "MMCT", "to": "NDLS", "quota": "VACANT"}
+      ]
+    }
+  ]
+}
